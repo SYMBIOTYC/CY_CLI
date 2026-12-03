@@ -38,3 +38,19 @@ cy hist
 ## Лицензия
 
 Apache-2.0
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY / Cyborg release and packaging sector mapping: **UNMAPPED** — no CY-specific sector page is present in the verified Cloud Wiki tree or public component catalog.
+- [macOS CY Bridge reference](https://github.com/SYMBIOTYC/CY_CLI/blob/main/packaging/macos/cy_bridge.README.md)
+
+### Ownership
+- Public platform API contracts: SYMBIOTYC/CLOUD
+- Cross-platform CLI release artifacts: this repository
+- CY CLI source implementation: [SYMBIOTYC/cy-cli](https://github.com/SYMBIOTYC/cy-cli)
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
