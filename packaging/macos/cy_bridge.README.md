@@ -76,3 +76,20 @@ exposes a minimal `GET /` 404 (no UI).
 
 `cy-bridge/2.1` is bundled in CY-CLI v0.2.7+. Older releases use `2.0`
 (no retry, no sandbox, no usage logging, no parallel tool execution).
+
+## SYMBIOTYC Cloud — Documentation & Integration
+
+### Canonical Documentation
+- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public Site](https://symbiotyc.github.io/CLOUD/)
+
+### Component Documentation
+- CY / Cyborg provider and bridge sector mapping: **UNMAPPED** — no CY-specific sector page is present in the verified Cloud Wiki tree or public component catalog.
+- Parent release package: [SYMBIOTYC/CY_CLI](https://github.com/SYMBIOTYC/CY_CLI)
+- Source CLI: [SYMBIOTYC/cy-cli](https://github.com/SYMBIOTYC/cy-cli)
+
+### Ownership
+- CY API gateway and bridge behavior: SYMBIOTYC CY platform repositories
+- macOS bridge implementation: this release package
+- Public Cloud platform contracts: SYMBIOTYC/CLOUD
+- Cross-project inventory: SYMBIOTYC/Ecosystem-Registry
